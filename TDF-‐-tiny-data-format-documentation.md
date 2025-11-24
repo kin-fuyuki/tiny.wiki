@@ -1,7 +1,7 @@
 	#comment
 	#: is custom format (you have to implement the parser for this yourself)
-	:backtick ``
-	:brackets <>
+	:backtick `
+	:brackets <
 	class
 		id:1234
 		object
