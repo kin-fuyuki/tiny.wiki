@@ -21,6 +21,7 @@
 	# linebreak+\+linebreak is the end of the string
 	< customitem insert bracket data
 	` customitem2 insert backtick data
+	@ pointer class.id
 	}
 	}
 	}
