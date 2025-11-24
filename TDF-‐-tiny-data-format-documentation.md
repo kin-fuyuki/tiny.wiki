@@ -11,8 +11,8 @@
 				number			i	1
 				hex				#	FF
 				bin				b	1010
-booltrue				B	T
-boolfalse				B	F
+	booltrue				B	T
+	boolfalse				B	F
 				float			f	3.14
 				text			"	example
 				customitem		<	insert bracket data
