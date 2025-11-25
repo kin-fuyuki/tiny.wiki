@@ -8,7 +8,7 @@
 	{ attributes
 	itemwithoutvalue
 	i number 1
-	# hex FF
+	h hex FF
 	b bin 1010
 	B booltrue T
 	B boolfalse F
