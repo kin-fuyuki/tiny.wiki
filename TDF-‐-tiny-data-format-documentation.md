@@ -1,7 +1,10 @@
 	#comment
+	
 	{ class
 	i id 1234
+	
 	{ object
+	
 	{ attributes
 	itemwithoutvalue
 	i number 1
@@ -12,13 +15,18 @@
 	f float 3.14
 	" text example
 	' character x
-	S textblock line 1
+	S textblock
+	line 1
 	line2
 	\
-	# linebreak+\+linebreak is the end of the string
 	< customitem insert bracket data
 	` customitem2 insert backtick data
 	@ pointer class.id
 	}
+	#attributes
+	
 	}
+	#object
+	
 	}
+	#class
