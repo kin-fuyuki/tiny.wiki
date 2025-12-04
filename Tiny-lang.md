@@ -16,7 +16,6 @@ Ignore space: Add `\` at the start of the line so it will not add an space befor
 
 ## example
 
-	```
 	;set variables
 	set flags=-Os
 	;compiler
@@ -40,7 +39,6 @@ Ignore space: Add `\` at the start of the line so it will not add an space befor
 	\n
 	;run tiny
 	tiny.exe
-	```
 
 # WARNING, THIS PROGRAM HAS STRICT SYNTAX
 ## The line MUST to have `;`,`set` and `%` as first character to be detected as comment, setter and variable, so you can have it in the command (without being interpreted by Tiny) by adding a space before.
