@@ -2,8 +2,6 @@ theres no magic here, you must set level as one of these values:
 
 ⠀
 
-⠀
-
 -1: none
 
 0: error
@@ -17,8 +15,12 @@ theres no magic here, you must set level as one of these values:
 4: echo
 
 
+⠀
+
 4 will output everything, -1 will output nothing (besides fatal, since this must be used only for crashes)
 
+
+⠀
 
 the name of the functions are:
 
