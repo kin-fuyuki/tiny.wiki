@@ -1,3 +1,14 @@
+rules:
+everything must be on the start of the line, intendation is bloat.
+everything must have a type as the first character, 256 types is more than enough and more than this would also cause bloat.
+the format must always be:
+
+defines
+{ a_class
+type name value
+
+someday in the future ill make it SIMD
+
 	#comment
 	
 	{ class
