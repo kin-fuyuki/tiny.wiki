@@ -1,21 +1,37 @@
-`theres no magic here, you must set level as one of these values:`
+theres no magic here, you must set level as one of these values:
+⠀
+⠀
 
-`-1: none`
-`0: error`
-`1: success`
-`2: warning`
-`3: message`
-`4: echo`
+-1: none
 
-`4 will output everything, -1 will output nothing (besides fatal, since this must be used only for crashes)`
+0: error
 
-`the name of the functions are:`
+1: success
 
-`fatal`
-`error`
-`success`
-`warning`
-`message`
-`echo`
+2: warning
 
-`![alt](url)`
+3: message
+
+4: echo
+
+
+4 will output everything, -1 will output nothing (besides fatal, since this must be used only for crashes)
+
+
+the name of the functions are:
+
+
+fatal
+
+error
+
+success
+
+warning
+
+message
+
+echo
+
+
+![alt](url)
