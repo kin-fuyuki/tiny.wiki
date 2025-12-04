@@ -1,1 +1,3 @@
-Welcome to the tiny wiki!
+TINY SUITE
+
+look at the other pages of the wiki for specific stuff
