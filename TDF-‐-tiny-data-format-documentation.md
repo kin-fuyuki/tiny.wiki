@@ -17,6 +17,7 @@ someday in the future ill make it SIMD
 	{ object
 	
 	{ attributes
+	#this is basically a flag
 	itemwithoutvalue
 	i number 1
 	h hex FF
